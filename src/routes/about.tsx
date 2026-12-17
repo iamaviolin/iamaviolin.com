@@ -45,6 +45,7 @@ export const AboutRoute = () => (
         rel="noopener noreferrer">
         check out my interview with L-Acoustics
         </a>
+        <p>
         <a 
           href="https://soundgirls.org/category/blog/kathleen-chen/" 
         target="_blank" 
