@@ -18,7 +18,7 @@ export const ContactRoute = () => (
           <source type="image/webp" srcset={contactWebp} />
           <img
             src={contactPng}
-            alt="FOH at Meguro Persimmon Hall"
+            alt="Soundcheck for C'est Karma, from front-of-house"
           />
         </picture>
       </div>

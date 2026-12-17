@@ -23,11 +23,11 @@ export const AboutRoute = () => (
           Germany.
         </p>
         <p>
-          Though I’ve tried on various hats in the music industry, I'm currently
+          After trying various hats in the music industry, I'm now
           focused on mixing concerts/events and helping performers sound their
-          best onstage. In recent years I’ve had the pleasure of touring
+          best onstage. Since 2019, I’ve had the pleasure of touring
           internationally as a FOH/Monitor engineer and playback engineer. 
-          Otherwise, I am troubleshooting technical issues at Ableton. 
+          Otherwise, I am leading the Technical Support Team for software products at Ableton. 
           </p>
           <p>
           Previously, I studied violin performance and audio production, and 
@@ -36,7 +36,7 @@ export const AboutRoute = () => (
         <p>
           Representation in event technology has some ways to go. I've been
           working with local sound crew Soundsysters to teach and support
-          FLINTA* people interested in audio.
+          women, trans, and non-binary people interested in audio.
         </p>
          <p style={{ textAlign: "center", color: "orange", fontSize: "125%" }}>
         <a 
@@ -44,6 +44,12 @@ export const AboutRoute = () => (
         target="_blank" 
         rel="noopener noreferrer">
         check out my interview with L-Acoustics
+        </a>
+        <a 
+          href="https://soundgirls.org/category/blog/kathleen-chen/" 
+        target="_blank" 
+        rel="noopener noreferrer">
+        read my blogposts for SoundGirls
         </a>
         </p>      
         <p style={{ textAlign: "center", color: "orange", fontSize: "125%" }}>

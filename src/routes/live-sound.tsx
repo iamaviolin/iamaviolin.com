@@ -29,8 +29,8 @@ export const LiveSoundRoute = () => (
         </p>
         <p>
           In recent years I've toured internationally with artists including Büşra 
-          Kayıkçı, KAFVKA, Alice Phoebe Lou, C’est Karma, Edo Saiya, Salomea, and
-          Tuvaband. In 2025, I mixed FOH for a circus arena tour (up to 12,000 
+          Kayıkçı, Blumengarten, KAFVKA, C’est Karma, Edo Saiya, Salomea, and
+          Tuvaband. In 2025, I mixed FOH for Feuerwerk der Turnkunst, a circus arena tour (up to 12,000 
           cap.) across 22 cities with a 360° PA. I've also mixed stages in 
           Rock am Ring/Rock im Park, Highfield Festival, Elbphilharmonie 
           Hamburg, Vienna Konzerthaus, Meguro Persimmon Hall, among others. 
@@ -38,7 +38,7 @@ export const LiveSoundRoute = () => (
           <p>
           With my experience as a tech specialist at Ableton, I'm passionate about
           Live in the context of playback engineering, and creating robust MIDI/plug-in
-          setups for bands like Blumengarten.
+          setups for bands.
         </p>
         <p>
           My work ethic towards detail and expression is largely influenced by
@@ -66,9 +66,10 @@ export const LiveSoundRoute = () => (
           such as Kontraklang and Territory Disrupt.
         </p>
         <p>
-          This is an area I'm interested in developing, and I've completed
-          seminars with d&b (Line Array workshop, SL-Series) and L-Acoustics
-          (System Design & Workflow).
+          I've completed
+          seminars with d&b and was a 2025 grant winner 
+          for the L-Acoustics System System Expert trainings (Variable Curvature Line Source,
+          Sub-Low Frequencies, Loudspeaker System Calibration).
         </p>
       </span>
     </details>
@@ -80,8 +81,10 @@ export const LiveSoundRoute = () => (
           <img src={educationPng} alt="Soundsysters PA workshop in Berlin" />
         </picture>
         <p>
+          In 2025, I presented my talk, Bypass the Bullsh*t: Getting into 
+          Live Sound at the SAE Convention in Köln.
           With the feminist sound crew, Soundsysters, I've taught PA, Recording,
-          and DJ workshops. I've also facilitated skillsharing sessions for our
+          and DJ workshops for several years. I've also facilitated skillsharing sessions for our
           crew to exchange practical industry knowledge and get hands-on
           practice with mixing. In festival settings, I've guided teams
           of sound technicians and stagehands to learn the ropes of PA and stage
