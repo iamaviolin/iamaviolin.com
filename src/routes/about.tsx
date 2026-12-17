@@ -45,14 +45,14 @@ export const AboutRoute = () => (
         rel="noopener noreferrer">
         check out my interview with L-Acoustics
         </a>
-        <p>
-        <a 
-          href="https://soundgirls.org/category/blog/kathleen-chen/" 
-        target="_blank" 
+        <br />
+        <a
+          href="https://soundgirls.org/category/blog/kathleen-chen/"
+        target="_blank"
         rel="noopener noreferrer">
         read my blogposts for SoundGirls
         </a>
-        </p>      
+        </p>
         <p style={{ textAlign: "center", color: "orange", fontSize: "125%" }}>
           <Link href="/contact">say hello</Link>
         </p>
